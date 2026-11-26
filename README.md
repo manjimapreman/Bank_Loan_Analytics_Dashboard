@@ -52,10 +52,12 @@ The main objective of this project is to analyze bank loan data, understand loan
 ## Dashboard Preview
 
 ### Summary Dashboard
-![Summary Dashboard](screenshots/summary_dashboard.png)
+
+![Summary Dashboard](summary_dashboard.png)
 
 ### Overview Dashboard
-![Overview Dashboard](screenshots/overview_dashboard.png)
+
+![Overview Dashboard](overview_dashboard.png)
 
 ### Author
 MANJIMA PREMAN P
